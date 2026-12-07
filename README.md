@@ -8,7 +8,7 @@ Each office has its own router and ISP connection. R1 and R2 use GRE to create a
 
 ## Topology
 
-![Network topology](topology.webp)
+![Network topology](topology.png)
 
 ## IP Addressing
 
